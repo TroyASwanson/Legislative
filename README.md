@@ -1,0 +1,23 @@
+# CCCTU Legislative Tools
+
+A one-page cover for the Cook County College Teachers Union (AFT-IFT Local 1600) legislative tools, so they can be shared with one link:
+
+- [Legislative Dashboard](https://troyaswanson.github.io/Legdashboard/#/)
+- [Illinois Community College Shortfall Comparisons](https://troyaswanson.github.io/ComCollegeShortfallMap/)
+- [Illinois Community College Salary Dashboard](https://troyaswanson.github.io/ComCollegeSalaryDashboard)
+- [CCCTU Legislative Page](https://www.ccctu.org/legislative)
+
+Live site: https://troyaswanson.github.io/Legislative/
+
+## Files
+
+- `index.html` is the whole page, styled to match the Legislative Dashboard (Public Sans, near-black, CCCTU red).
+- `assets/` holds the CCCTU seal (`ccctu-logo.jpg`, and `ccctu-seal-white.png` for the dark panel), the favicon, and `social-card.png`, the preview image shown when the link is shared.
+
+To add or change a tool, edit its `<li>` in the list in `index.html`.
+
+## Hosting
+
+GitHub Pages from the `main` branch (Settings → Pages → Deploy from a branch → `main` / root).
+
+The CCCTU seal is the union's mark; all rights reserved.
