@@ -11,7 +11,7 @@ Live site: https://troyaswanson.github.io/Legislative/
 
 ## Files
 
-- `index.html` is the whole page, styled to match the Legislative Dashboard (Public Sans, near-black, CCCTU red).
+- `index.html` is the cover page and `about.html` is the About page, both, styled to match the Legislative Dashboard (Public Sans, near-black, CCCTU red).
 - `assets/` holds the CCCTU seal (`ccctu-logo.jpg`, and `ccctu-seal-white.png` for the dark panel), the favicon, and `social-card.png`, the preview image shown when the link is shared.
 
 To add or change a tool, edit its `<li>` in the list in `index.html`.
