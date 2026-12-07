@@ -6,6 +6,7 @@ A one-page cover for the Cook County College Teachers Union (AFT-IFT Local 1600)
 - [Illinois Community College Shortfall Comparisons](https://troyaswanson.github.io/ComCollegeShortfallMap/)
 - [Illinois Community College Salary Dashboard](https://troyaswanson.github.io/ComCollegeSalaryDashboard)
 - [CCCTU Legislative Page](https://www.ccctu.org/legislative)
+- [Community College Contract Repository](https://iwukyle1.github.io/il-cc-contracts/)
 - [Political Events Page](https://troyaswanson.github.io/LegEventLandingPage/)
 
 Live site: https://troyaswanson.github.io/Legislative/
