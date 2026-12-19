@@ -9,6 +9,8 @@ A one-page cover for the Cook County College Teachers Union (AFT-IFT Local 1600)
 - [Community College Contract Finder](https://iwukyle1.github.io/il-cc-contracts/)
 - [Political Events Page](https://troyaswanson.github.io/LegEventLandingPage/)
 - [Community College Scrolling Funding Explainer](https://troyaswanson.github.io/CCFundingExplanation/)
+- [Funding Break Down for Each District](https://troyaswanson.github.io/CCFundingExplanation/districts.html)
+- [Rose chart funding for each college](https://troyaswanson.github.io/CCFundingExplanation/formula.html)
 
 Live site: https://troyaswanson.github.io/Legislative/
 
