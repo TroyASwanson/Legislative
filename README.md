@@ -3,11 +3,12 @@
 A one-page cover for the Cook County College Teachers Union (AFT-IFT Local 1600) legislative tools, so they can be shared with one link:
 
 - [Legislative Dashboard](https://troyaswanson.github.io/Legdashboard/#/)
-- [Illinois Community College Shortfall Comparisons](https://troyaswanson.github.io/ComCollegeShortfallMap/)
-- [Illinois Community College Salary Dashboard](https://troyaswanson.github.io/ComCollegeSalaryDashboard)
+- [Illinois Community College Shortfall Calculator](https://troyaswanson.github.io/ComCollegeShortfallMap/)
+- [Community College Salary Dashboard](https://troyaswanson.github.io/ComCollegeSalaryDashboard)
 - [CCCTU Legislative Page](https://www.ccctu.org/legislative)
-- [Community College Contract Repository](https://iwukyle1.github.io/il-cc-contracts/)
+- [Community College Contract Finder](https://iwukyle1.github.io/il-cc-contracts/)
 - [Political Events Page](https://troyaswanson.github.io/LegEventLandingPage/)
+- [Community College Scrolling Funding Explainer](https://troyaswanson.github.io/CCFundingExplanation/)
 
 Live site: https://troyaswanson.github.io/Legislative/
 
